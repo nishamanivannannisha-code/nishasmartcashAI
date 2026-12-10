@@ -1,0 +1,6 @@
+{
+  "name": "SmartCash AI",
+  "description": "SmartCash AI – See Your Money. Understand Your Business. Predict Your Future. AI-powered financial management, multi-format invoice & spreadsheet scanning, cash flow analytics, and predictive insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
